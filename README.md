@@ -6,7 +6,7 @@ I’m also learning **AI infrastructure**, especially how models are served. If 
 
 **I’m looking for internships and research opportunities.** I’m particularly interested in AI agents and backend engineering, and I’m open to other engineering roles and research collaborations.
 
-[Email me](mailto:mistletoepray@gmail.com) · [Personal website](https://pixelpapillon.github.io/)
+[Email me](mailto:mistletoepray@gmail.com)
 
 ## Publication
 
