@@ -1,4 +1,4 @@
-# Tianlun Pan
+# vera pan
 
 I’m an undergraduate at **Xi’an Jiaotong-Liverpool University (XJTLU)**. My current research is in **video anomaly detection (VAD)**. I’m interested in what makes an event stand out and how we can tell whether a model noticed it for the right reason.
 
